@@ -14,6 +14,6 @@
 // @connect      127.0.0.1
 // @connect      localhost
 // @connect      *
-// @downloadURL  https://github.com/ltseverydayyou/userscripts/raw/main/media%20finder.user.js
-// @updateURL    https://github.com/ltseverydayyou/userscripts/raw/main/media%20finder.meta.js
+// @downloadURL  https://gitlab.com/ltseverydayyou/userscripts/-/raw/main/media%20finder.user.js
+// @updateURL    https://gitlab.com/ltseverydayyou/userscripts/-/raw/main/media%20finder.meta.js
 // ==/UserScript==
