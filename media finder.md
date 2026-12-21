@@ -1,6 +1,6 @@
 # Media Finder
 
-Install or update [the userscript](https://ltseverydayyou.gitlab.io/userscripts/media%20finder.user.js) in a userscript manager. Version 1.9.0 adds cross-origin request permissions and frame detection, so reinstalling the updated script may be necessary if your manager retains old permissions. Allow the media host when the manager asks.
+Install or update [the userscript](https://ltseverydayyou.github.io/userscripts/media%20finder.user.js) in a userscript manager. Version 1.9.0 adds cross-origin request permissions and frame detection, so reinstalling the updated script may be necessary if your manager retains old permissions. Allow the media host when the manager asks.
 
 Version 1.9.1 fixes recording setup stopping immediately on `Cannot capture from element with cross-origin data`. An accessible direct media file now gets a fetch-and-record retry, with cancellable setup and clear instructions when that retry is unavailable.
 
