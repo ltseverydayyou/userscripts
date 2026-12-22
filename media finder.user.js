@@ -30,7 +30,7 @@
   if (globalThis[INSTANCE_KEY]) return;
   globalThis[INSTANCE_KEY] = true;
 
-  const GITHUB_URL = 'https://gitlab.com/ltseverydayyou';
+  const GITHUB_URL = 'https://github.com/ltseverydayyou';
   const GITHUB_HANDLE = '@ltseverydayyou';
   const GITHUB_ICON_SVG = `
     <svg class="mf_brandicon" viewBox="0 0 32 32" aria-hidden="true" focusable="false" xmlns="http://www.w3.org/2000/svg">
