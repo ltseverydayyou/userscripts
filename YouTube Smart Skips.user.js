@@ -1,6 +1,6 @@
 // ==UserScript==
 // @name         YouTube Smart Skips
-// @namespace    https://gitlab.com/ltseverydayyou
+// @namespace    https://github.com/ltseverydayyou
 // @version      1.0.0
 // @description  Skip YouTube sponsors, intros, outros and more with SponsorBlock, manual controls and saved settings.
 // @match        https://www.youtube.com/*
